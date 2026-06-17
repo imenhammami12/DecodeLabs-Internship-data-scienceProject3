@@ -1,0 +1,4 @@
+Cluster,TotalSpend,OrderCount,AvgOrderValue,AvgQuantity,AvgItemsInCart,ReturnRate,CouponUsageRate,FavPayment,FavProduct,FavReferral
+0,541.608,1.0,541.608,2.118,4.454,0.431,0.735,2.108,3.165,2.033
+1,1819.948,1.0,1819.948,4.181,7.032,0.396,0.754,1.874,2.754,1.899
+2,1775.98,2.0,887.99,2.727,5.045,0.273,0.727,1.455,2.455,1.364
